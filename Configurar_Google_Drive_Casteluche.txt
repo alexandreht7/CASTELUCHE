@@ -1,0 +1,34 @@
+CASTELUCHE — AGENDA MUSICAL COM SALVAMENTO NO GOOGLE DRIVE
+
+O que foi alterado
+- Removidos os botões Exportar backup e Importar backup.
+- Adicionado Conectar Google Drive.
+- Depois de conectar, cada inclusão, edição ou exclusão de evento é salva no Google Drive automaticamente.
+- O botão Salvar no Drive permite forçar uma gravação manual.
+- As duas unidades são guardadas no mesmo arquivo Casteluche_Agenda_Musical.json.
+
+ANTES DE USAR
+A integração precisa de uma autorização OAuth da sua própria conta Google. Não informe sua senha a ninguém e não cole client secret no aplicativo. O aplicativo usa somente um ID de cliente OAuth público e solicita o escopo drive.file, que limita o acesso aos arquivos criados/abertos pelo app.
+
+CONFIGURAÇÃO NO GOOGLE CLOUD
+1. Publique a pasta do aplicativo em um endereço HTTPS. Todos os arquivos da pasta devem ficar juntos.
+2. Abra https://console.cloud.google.com/ e crie ou selecione um projeto.
+3. Em APIs e serviços > Biblioteca, ative Google Drive API.
+4. Configure a tela de consentimento/autenticação Google e inclua sua conta como usuária de teste, caso o app esteja em modo de teste.
+5. Em Google Auth Platform > Clients (ou APIs e serviços > Credenciais), crie um OAuth Client ID do tipo Aplicativo da Web.
+6. Em Origens JavaScript autorizadas, adicione exatamente a origem do site publicado (exemplo: https://agenda.seudominio.com.br). Não inclua /index.html no final.
+7. Copie o ID do cliente OAuth (termina em .apps.googleusercontent.com).
+8. Abra a agenda publicada, clique em Conectar Google Drive e cole esse ID. Em seguida, escolha sua conta Google e autorize.
+
+COMO FUNCIONA
+- Na primeira conexão, se ainda não houver arquivo, a agenda cria Casteluche_Agenda_Musical.json no seu Meu Drive e grava os eventos existentes neste aparelho.
+- Ao conectar em outro aparelho, a agenda procura o arquivo no mesmo Google Drive e carrega os eventos salvos.
+- Se houver dados diferentes no aparelho e no Drive, o aplicativo pergunta qual versão manter.
+- Após a autorização, os eventos são salvos automaticamente no Drive durante aquela sessão. A autorização pode precisar ser renovada ao abrir a agenda novamente ou quando expirar.
+- A agenda continua mantendo uma cópia de trabalho no navegador para abrir e responder rapidamente.
+
+IMPORTANTE
+- O salvamento no Drive só começa depois da conexão OAuth ser concluída com sucesso.
+- O endereço HTTPS do site precisa ser o mesmo cadastrado nas Origens JavaScript autorizadas.
+- Se houver edição simultânea em dois aparelhos, conecte e sincronize antes de começar a editar em ambos para evitar sobrescrita de alterações.
+- Esta versão remove a exportação/importação manual de backup, conforme solicitado.

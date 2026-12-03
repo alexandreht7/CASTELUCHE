@@ -1,0 +1,49 @@
+CASTELUCHE — AGENDA MUSICAL (DUAS UNIDADES)
+
+O pacote contém a agenda mensal do Casteluche, com abas independentes para São Miguel Matriz e Penha, além de uma visão geral das duas unidades.
+
+O QUE FOI INCLUÍDO
+- Aba “Casteluche São Miguel Matriz” com calendário e eventos da matriz.
+- Aba “Casteluche Penha” com calendário e eventos da unidade Penha.
+- Aba “Visão geral” reúne os eventos das duas unidades.
+- Cada evento fica vinculado a uma unidade; ao cadastrar dentro de uma aba, ela já vem selecionada.
+- Cadastro de Solo, Dupla ou Banda, número de músicos, estilo, horário, cachê, contato e status.
+- Exportação e importação de backup, preservando a unidade de cada evento.
+- Novo logo oficial Casteluche (arquivo enviado em 30/11/2026) no cabeçalho da agenda.
+- Ícones do celular, computador e favicon atualizados com o novo logo enviado.
+- Recursos para instalação como aplicativo (PWA).
+- Cores automáticas no calendário: verde para músico confirmado, dourado para reservado, azul para disponível, cinza para realizado e vermelho para cancelado. Quando houver mais de um evento no mesmo dia, a cor destaca o status de maior prioridade (confirmado primeiro).
+
+NOMES DAS UNIDADES
+- Casteluche São Miguel Matriz
+- Casteluche Penha
+Os dados antigos identificados como Unidade 1 e Unidade 2 continuam associados, respectivamente, à Matriz e à Penha.
+
+COMO INSTALAR O ÍCONE
+A agenda precisa estar publicada em um endereço HTTPS para permitir instalação como aplicativo.
+
+ANDROID (Chrome)
+1. Abra o link publicado no Chrome.
+2. Toque no menu ⋮ e escolha “Instalar app” ou “Adicionar à tela inicial”.
+3. Confirme. O ícone Casteluche aparecerá na tela do celular.
+
+IPHONE (Safari)
+1. Abra o link publicado no Safari.
+2. Toque em Compartilhar.
+3. Escolha “Adicionar à Tela de Início” e confirme.
+
+WINDOWS (Chrome ou Edge)
+1. Abra o link publicado no navegador.
+2. Use o ícone de instalação na barra de endereço, quando aparecer, ou o menu do navegador e escolha “Instalar Casteluche”.
+
+ATENÇÃO SOBRE OS DADOS
+Nesta versão, os dados ficam salvos no armazenamento local do navegador e aparelho. Isso significa que os dados não aparecem automaticamente no outro celular ou computador. Para compartilhar a mesma agenda entre as duas unidades e vários aparelhos em tempo real, será necessário publicar e conectar a agenda a um banco de dados online.
+
+Para transferir manualmente, use “Exportar backup” no aparelho antigo e “Importar backup” no novo.
+
+ARQUIVOS
+- index.html: aplicativo da agenda
+- manifest.webmanifest: nome, aparência e ícones do aplicativo
+- service-worker.js: cache para abertura mais rápida após a primeira visita
+- assets/logo-casteluche.png: novo logo oficial utilizado no cabeçalho.
+- icons/: ícones para celular e computador com o logo Casteluche
